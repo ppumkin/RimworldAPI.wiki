@@ -3,9 +3,10 @@ Welcome to the RimworldAPI wiki!!!
 Pardeike started off and discussed the code that he uses for "patching" into methods to allow for base.Overriding() for extension type of programming. 
 
 An abstract of 3 Levels of creating mods was explained
-XML
-C# Kitting
-C# Advanced
+
+- XML
+- C# Kitting
+- C# Advanced
 
 Essentially to help everyone hook into the Rimworld DLL in an easy "API" like way. 
 
