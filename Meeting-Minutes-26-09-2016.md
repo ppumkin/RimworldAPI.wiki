@@ -24,7 +24,7 @@ Discussed what the current team of modders are working on and how they could ben
 
 -30  Minute mark
 
-We tended to agree allot on how awesome this sounds and that it really sounds more like a framework that could extend beyond just Rimworld integration. 
+We tended to agree allot on how awesome this sounds and that it really sounds more like a framework that could allow 3rd party applications to integrate into Rimworld. :)
 
 -45 minute mark
 
@@ -32,7 +32,7 @@ We discussed our current commitment to the project.
 - pardeike committed to it as a sideproject
 - bucketsmith committed to it as a sideproject
 - ppumkin committed to it as a sideproject
-- awaiting commitment message from any other current team memebers
+- awaiting commitment message from any other current team members
 
 We discussed an initial roadmap. Get a proof of concept going. ppumkin suggested porting his mod to use this framework instead of the rawcode jump injector
 
