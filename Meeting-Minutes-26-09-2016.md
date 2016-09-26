@@ -42,5 +42,6 @@ We invite everybody to join us
 -60 minute mark
 
 created initial name and repository 
+
 created this document
 
