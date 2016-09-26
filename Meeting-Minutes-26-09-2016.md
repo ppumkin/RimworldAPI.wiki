@@ -18,7 +18,7 @@ One of the main reasons are hooks that can be reused without any consequence bet
 
 Proceeded to discuss use cases, mostly based on Bucketsmith's experience on how the DLL can help solve the fundamental blocks in Rimworld, that should be allot easier to get working.
 
-Discussed some top level way of using XML, but not limited to XML for allowing non C# coders to leverage the DLL. This topic was somewhat inconclusive but remains a key aspect for the DLL
+Discussed some top level way of using XML, but not limited to XML (like YAML, JSON,etc) for allowing XML mod creators to easily leverage C# type code directly from the framework DLL. This topic was somewhat inconclusive but remains a key aspect for the framework DLL.
 
 Discussed what the current team of modders are working on and how they could benefit from such a framework
 
