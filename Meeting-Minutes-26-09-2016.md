@@ -10,7 +10,7 @@ An abstract of 3 Levels of creating mods was explained
 
 Essentially to help everyone hook into the Rimworld DLL in an easy "API" like way. 
 
-The abstract is to have a Generic framework to hook into the Rimworld DLL for any level of mod creators.
+The abstract is to have a Generic framework to hook into the Rimworld DLL for any skill level of mod creators.
 
 One of the main reasons are hooks that can be reused without any consequence between mods.
 
